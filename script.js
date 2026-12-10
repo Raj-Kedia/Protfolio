@@ -176,12 +176,12 @@ document.addEventListener('DOMContentLoaded', () => {
     // === Typewriter Effect ===
     const typewriterEl = document.getElementById('typewriter');
     const phrases = [
-        'full-stack systems',
-        'Android applications',
-        'embedded solutions',
-        'cloud services',
-        'chess analyzers',
-        'scalable APIs'
+        'agentic AI & RAG systems',
+        'scalable FastAPI backends',
+        'React 19 & TypeScript apps',
+        'Redis-cached architectures',
+        'Android & edge solutions',
+        'cloud-native pipelines'
     ];
     let phraseIndex = 0;
     let charIndex = 0;
